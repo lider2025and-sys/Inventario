@@ -24,3 +24,43 @@
 title{
   background-color: aliceblue;
 }
+:root{
+  --blue-900:#0b2a55; --blue-700:#16529a; --blue-600:#2a6fca;
+  --bg:#f4f6fa; --text:#1b2b3a; --muted:#6b7c93;
+  --radius:16px; --shadow:0 8px 24px rgba(16,24,40,.08);
+}
+
+/* Base */
+body.layout{background:var(--bg); color:var(--text);}
+.content{min-height:100vh;}
+
+/* Topbar */
+.topbar{height:56px; background:linear-gradient(90deg,var(--blue-900),var(--blue-700)); color:#fff; position:sticky; top:0; z-index:1000;}
+.btn-ghost{background:transparent; border:0}
+.brand{color:#fff}
+
+/* Sidebar */
+.sidebar{width:260px; background:linear-gradient(180deg,#0f2f5f,#0c254a); color:#dbe7ff;}
+.sidebar-title{color:#fff; letter-spacing:.4px}
+.menu .menu-item{color:#dbe7ff; border-radius:12px; padding:.6rem .75rem}
+.menu .menu-item:hover{background:rgba(255,255,255,.08); color:#fff}
+.menu .menu-item.active{background:rgba(255,255,255,.14); color:#fff}
+@media (max-width: 992px){ .sidebar{position:fixed; left:0; top:0; height:100%; z-index:1050} }
+
+/* Content spacing */
+.content{padding:0}
+.content-header{padding:1rem 1rem 0 1rem}
+@media(min-width:768px){ .content-header{padding:1.25rem 1.5rem 0} }
+
+/* Cards / KPIs */
+.card-modern{background:#fff; border-radius:var(--radius); border:1px solid #eef1f6; box-shadow:var(--shadow);}
+.page-title{font-weight:800; margin:0}
+.kpi-icon{font-size:1.75rem}
+
+/* Carousel captions legibles */
+.caption-blur{backdrop-filter: blur(6px); background:rgba(0,0,0,.35); border-radius:12px; padding:.5rem .75rem;}
+.caption-blur h5,.caption-blur p{color:#fff}
+
+/* Fondo sección dashboard (separa visualmente) */
+.bg-dashboard{background-blend-mode:multiply; background-color:rgba(12,37,74,.12)}
+.text-secondary{color:var(--muted)!important}
